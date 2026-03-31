@@ -1,0 +1,90 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Quotes Info",
+    "description": "Supports both single stock object and dynamic map response",
+    "type": "object",
+    "properties": {
+        "symbol": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string"
+        },
+        "exchange": {
+            "type": "string"
+        },
+        "mic_code": {
+            "type": "string"
+        },
+        "currency": {
+            "type": "string"
+        },
+        "datetime": {
+            "type": "string",
+            "format": "date"
+        },
+        "timestamp": {
+            "type": "integer"
+        },
+        "last_quote_at": {
+            "type": "integer"
+        },
+        "open": {
+            "type": "string"
+        },
+        "high": {
+            "type": "string"
+        },
+        "low": {
+            "type": "string"
+        },
+        "close": {
+            "type": "string"
+        },
+        "volume": {
+            "type": "string"
+        },
+        "previous_close": {
+            "type": "string"
+        },
+        "change": {
+            "type": "string"
+        },
+        "percent_change": {
+            "type": "string"
+        },
+        "average_volume": {
+            "type": "string"
+        },
+        "is_market_open": {
+            "type": "boolean"
+        },
+        "fifty_two_week": {
+            "type": "object",
+            "properties": {
+                "low": {
+                    "type": "string"
+                },
+                "high": {
+                    "type": "string"
+                },
+                "low_change": {
+                    "type": "string"
+                },
+                "high_change": {
+                    "type": "string"
+                },
+                "low_change_percent": {
+                    "type": "string"
+                },
+                "high_change_percent": {
+                    "type": "string"
+                },
+                "range": {
+                    "type": "string"
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}

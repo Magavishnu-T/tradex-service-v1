@@ -1,0 +1,67 @@
+openapi: 3.1.0
+info:
+  title: TradeX Live Tracker API
+  version: 1.0.0
+  description: API documentation for multi-asset market tracking (commodities + quotes)
+servers:
+  - url: http://localhost:8080
+security:
+  - apiKey: []
+paths:
+  /tradex-service/commodities:
+    get:
+      summary: Get list of available commodities
+      operationId: getCommodities
+      parameters:
+        - $ref: '#/components/parameters/symbols'
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: commodities.schema.json
+        '400':
+          description: Bad request
+        '401':
+          description: Unauthorized
+        '500':
+          description: Internal Server Error
+      tags: 
+        - WatchList
+
+  /tradex-service/quotes:
+    get:
+      summary: Get live quote data for commodities
+      operationId: getQuotes
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                $ref: quotes.schema.json
+        '400':
+          description: Bad request
+        '401':
+          description: Unauthorized
+        '500':
+          description: Internal Server Error
+      tags: 
+        - WatchList
+
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: X-API-KEY
+  parameters:
+    symbols:
+      name: symbols
+      in: query
+      required: true
+      description: Comma separated commodity symbols (e.g., CL1,CC1)
+      schema:
+        type: string
+        example: CL1,CC1

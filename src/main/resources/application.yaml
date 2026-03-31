@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: tradex
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tradex?currentSchema=tradex_management
+    username: postgres
+    password: tradex
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: validate
+
+logging:
+  level:
+    tradex: DEBUG
+
+camel:
+  springboot:
+    main-run-controller: true
+    use-breadcrumb: true
+    name: John
+    use-mdc-logging: true
+  
+twelvedata:
+    apikey: be601dadb67a440fa267637910fd5a7f
+    url: https://api.twelvedata.com
+  
+app:
+  batch:
+    size: 50

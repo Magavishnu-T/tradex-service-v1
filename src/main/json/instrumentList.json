@@ -1,0 +1,67 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "InstrumentList",
+    "type": "object",
+    "properties": {
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "symbol": {
+                        "type": "string",
+                        "example": "ZYDUSWELL"
+                    },
+                    "name": {
+                        "type": "string",
+                        "example": "Zydus Wellness Ltd."
+                    },
+                    "currency": {
+                        "type": "string",
+                        "example": "INR"
+                    },
+                    "exchange": {
+                        "type": "string",
+                        "example": "NSE"
+                    },
+                    "mic_code": {
+                        "type": "string",
+                        "example": "XNSE"
+                    },
+                    "country": {
+                        "type": "string",
+                        "example": "India"
+                    },
+                    "type": {
+                        "type": "string",
+                        "example": "Common Stock"
+                    },
+                    "figi_code": {
+                        "type": "string",
+                        "example": "BBG000FR6KN7"
+                    },
+                    "cfi_code": {
+                        "type": "string",
+                        "example": "ESVUFR"
+                    },
+                    "isin": {
+                        "type": "string",
+                        "example": "request_access_via_add_ons"
+                    },
+                    "cusip": {
+                        "type": "string",
+                        "example": "request_access_via_add_ons"
+                    }
+                }
+            }
+        },
+        "count": {
+            "type": "integer",
+            "example": 8386
+        },
+        "status": {
+            "type": "string",
+            "example": "ok"
+        }
+    }
+}

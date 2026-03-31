@@ -1,0 +1,41 @@
+{
+    "request": {
+        "url": "/stocks?country=USA",
+        "method": "GET"
+    },
+    "response": {
+        "status": 200,
+        "jsonBody": {
+            "data": [
+                {
+                    "symbol": "ZZHGY",
+                    "name": "ZhongAn Online P&C Insurance Co., Ltd. ADR",
+                    "currency": "USD",
+                    "exchange": "OTC",
+                    "mic_code": "PINX",
+                    "country": "United States",
+                    "type": "American Depositary Receipt",
+                    "figi_code": "BBG00JFF8CL0",
+                    "cfi_code": "",
+                    "isin": "request_access_via_add_ons",
+                    "cusip": "request_access_via_add_ons"
+                },
+                {
+                    "symbol": "ZZZOF",
+                    "name": "Zinc One Resources Inc.",
+                    "currency": "USD",
+                    "exchange": "OTC",
+                    "mic_code": "PSGM",
+                    "country": "United States",
+                    "type": "Common Stock",
+                    "figi_code": "BBG000WJ51P7",
+                    "cfi_code": "ESVUFR",
+                    "isin": "request_access_via_add_ons",
+                    "cusip": "request_access_via_add_ons"
+                }
+            ],
+            "count": 20798,
+            "status": "ok"
+        }
+    }
+}
